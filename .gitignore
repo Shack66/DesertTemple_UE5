@@ -76,3 +76,6 @@ DerivedDataCache/*
 
 Plugins/_src_UnrealClaude/
 Plugins/UnrealClaude/
+Blender/Animations/Link_Door.blend1
+Blender/Animations/Link_Lever.blend1
+*.blend1
